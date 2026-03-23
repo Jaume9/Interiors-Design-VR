@@ -1,0 +1,8 @@
+Model Information:
+* title:	VR Luxury Commercial Lobby - EL12
+* source:	https://sketchfab.com/3d-models/vr-luxury-commercial-lobby-el12-b42ac1e90cd64fbdb6921f7ca358e4e6
+* author:	lazae (https://sketchfab.com/lazae)
+
+Model License:
+* license type:	SKETCHFAB Standard (https://sketchfab.com/licenses)
+* requirements:	Under basic restrictions, use worldwide, on all types of media, commercially or not, and in all types of derivative works

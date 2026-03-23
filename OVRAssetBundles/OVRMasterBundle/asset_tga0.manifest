@@ -1,0 +1,38 @@
+ManifestFileVersion: 0
+CRC: 4154400217
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 3e18dc874a620180bdd57834135d9a5a
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b0363f7088f9761414f730641bf9a24b
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Assets/Models/Furniture/Source/Textures/chair_chair_Metallic.tga
+- Assets/Assets/Models/Furniture/Source/Textures/RoundTable_BaseColor.tga
+- Assets/Oculus/VR/Textures/OculusTouchForQuestAndRiftS/OculusQuestTouchControllerTexture.tga
+- Assets/Oculus/VR/Textures/OculusTouchForQuest2/OculusTouchForQuest2_AlbedoRoughness.tga
+- Assets/Assets/Models/Furniture/Source/Textures/2Seat_BaseColor.tga
+- Assets/Assets/Models/Furniture/Source/Textures/3SeatDirt_Normal.tga
+- Assets/Assets/Models/Furniture/Source/Textures/RoundTable_Normal.tga
+- Assets/Models/School Supplies/Models/Textures/pen_pencil_eraser.tga
+- Assets/Assets/Models/Furniture/Source/Textures/MetalTable_Normal.tga
+- Assets/Assets/Models/Furniture/Source/Textures/chair_chair_Albedo.tga
+- Assets/Assets/Models/Furniture/Source/Textures/closet2_BaseColor.tga
+- Assets/Assets/Models/Furniture/Source/Textures/MetalTable_BaseColor.tga
+- Assets/Assets/Models/Furniture/Source/Textures/3SeatDirt_mask.tga
+- Assets/Assets/Models/Furniture/Source/Textures/closet3_mask.tga
+- Assets/Assets/Models/Furniture/Source/Textures/closet3_BaseColor.tga
+- Assets/Assets/Models/Furniture/Source/Textures/RoundTable_mask.tga
+- Assets/Assets/Models/Furniture/Source/Textures/2Seat_mask.tga
+- Assets/Assets/Models/Furniture/Source/Textures/3SeatDirt_BaseColor.tga
+- Assets/Models/School Supplies/Models/Textures/pen_pencil_eraser_metallic.tga
+- Assets/Assets/Models/Furniture/Source/Textures/2Seat_Normal.tga
+- Assets/Assets/Models/Furniture/Source/Textures/MetalTable_mask.tga
+- Assets/Assets/Models/Furniture/Source/Textures/closet2_mask.tga
+Dependencies: []

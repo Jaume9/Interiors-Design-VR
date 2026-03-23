@@ -1,0 +1,33 @@
+ManifestFileVersion: 0
+CRC: 2433826829
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e43a40a7752d0ed1381b991d1e45ecd0
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: c4fe1fdcbb1a331074c17958100faf9a
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Assets/Models/Lobby/vr_luxury_commercial_lobby_-_el12/scene.gltf
+Dependencies:
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_jpeg0
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_shader0

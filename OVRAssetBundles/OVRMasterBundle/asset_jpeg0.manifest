@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+CRC: 2957849344
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a78438c4d99b25e33dddb64860564464
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b0363f7088f9761414f730641bf9a24b
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Assets/Models/Lobby/vr_luxury_commercial_lobby_-_el12/textures/lambert38SG_baseColor.jpeg
+- Assets/Assets/Models/Lobby/vr_luxury_commercial_lobby_-_el12/textures/lambert36SG_baseColor.jpeg
+- Assets/Assets/Models/Lobby/vr_luxury_commercial_lobby_-_el12/textures/lambert37SG_baseColor.jpeg
+- Assets/Assets/Models/Lobby/vr_luxury_commercial_lobby_-_el12/textures/lambert34SG_baseColor.jpeg
+- Assets/Assets/Models/Lobby/vr_luxury_commercial_lobby_-_el12/textures/lambert35SG_baseColor.jpeg
+Dependencies: []

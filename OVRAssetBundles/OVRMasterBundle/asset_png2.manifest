@@ -1,0 +1,48 @@
+ManifestFileVersion: 0
+CRC: 873750943
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 71834a6b77f7070e1e989798f02d28ae
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: c21d61fe394c58399df3c6fb5c7c99b3
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Assets/Models/Furniture/Source/Textures/closet2_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_11_Height.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_9_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_15_Height.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_13_Height.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_4_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_8_Occlusion.png
+- Assets/AK Studio Art/Waste Can/Textures/Waste_Can_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_4_Albedo.png
+- Assets/Oculus/SampleFramework/Usage/SharedAssets/Textures/room_atlas_02_emi.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Wood/Wood_2_Height.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_6_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Wood/Wood_2_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_11_Albedo.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_13_Albedo.png
+- Assets/Oculus/VR/Textures/MetaQuestTouchPro/controller_l_lo_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_2_Normal.png
+- Assets/Oculus/SampleFramework/Usage/Locomotion/Textures/floor_tile_01_dif.png
+- Assets/Oculus/Interaction/Runtime/Textures/fingers_glow_mask.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_14_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_15_Metallic.png
+- Assets/Oculus/VR/Textures/MetaQuestTouchPro/controller_l_lo_BaseColor.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_6_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_10_Height.png
+- Assets/Oculus/VR/Textures/MetaQuestTouchPro/batteryIndicatorTexture32.png
+- Assets/Oculus/Interaction/Samples/Textures/RoundCorners.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_11_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_10_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_6_Albedo.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Wood/Wood_2_Albedo.png
+Dependencies: []

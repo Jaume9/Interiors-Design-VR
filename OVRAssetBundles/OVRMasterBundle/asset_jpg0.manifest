@@ -1,0 +1,24 @@
+ManifestFileVersion: 0
+CRC: 2670132604
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a447b25fd2a11b5213a87f097d30d2cb
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: c21d61fe394c58399df3c6fb5c7c99b3
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Assets/Imatges/porraPose.jpg
+- Assets/Assets/Imatges/bunnyPose.jpg
+- Assets/Assets/Imatges/spiderPose.jpg
+- Assets/Assets/Imatges/okPose.jpg
+- Assets/Assets/Imatges/surfPose.jpg
+- Assets/Assets/Imatges/LPose.jpg
+Dependencies: []

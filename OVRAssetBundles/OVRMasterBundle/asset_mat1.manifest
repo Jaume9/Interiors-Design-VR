@@ -1,0 +1,39 @@
+ManifestFileVersion: 0
+CRC: 536621769
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: ddc4d7f0005f71d952d9a2aab4336406
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: f9f3d136959ac0e7043e721e899342fb
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Materials/Walls/mWall_15.mat
+- Assets/Oculus/VR/Meshes/MetaQuestTouchPro/Materials/MetaQuestProLeft_Material.mat
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Materials/Wood/mWood_2.mat
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Materials/Walls/mWall_11.mat
+- Assets/Assets/Models/Furniture/Source/Materials/closet3_BaseColor.mat
+- Assets/Models/School Supplies/Models/Materials/pen_pencil_eraser.mat
+- Assets/Hessburg - Triangle Set Square/Materials/TriangleSetSquare.mat
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Materials/Walls/mWall_14.mat
+- Assets/Oculus/Interaction/Runtime/Materials/OculusHand.mat
+- Assets/Oculus/SampleFramework/Usage/Locomotion/Materials/MAT_floor_tile_01.mat
+- Assets/Oculus/Interaction/Runtime/Materials/Unlit Material.mat
+- Assets/Assets/Models/Furniture/Source/Materials/RoundTable_BaseColor.mat
+Dependencies:
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_png0
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_png1
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_png2
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_png3
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_psd0
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_shader0
+- C:/Users/jejej/OneDrive/Escritorio/Create with Code/DissenyInteriors/OVRAssetBundles/OVRMasterBundle/asset_tga0

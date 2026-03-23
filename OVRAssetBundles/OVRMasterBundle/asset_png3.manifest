@@ -1,0 +1,28 @@
+ManifestFileVersion: 0
+CRC: 2375922300
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: a1a16d418b7e29a8e19c7ceb6118fdcf
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b0363f7088f9761414f730641bf9a24b
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/AK Studio Art/Waste Can/Textures/Waste_Can_AlbedoTransparency_green.png
+- Assets/Assets/Models/Furniture/Source/Textures/closet3_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_9_Albedo.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_4_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_14_Height.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Wood/Wood_2_Occlusion.png
+- Assets/Oculus/VR/Textures/MetaQuestTouchPro/controller_r_lo_BaseColor.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_12_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_2_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_12_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_3_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_9_Normal.png
+Dependencies: []

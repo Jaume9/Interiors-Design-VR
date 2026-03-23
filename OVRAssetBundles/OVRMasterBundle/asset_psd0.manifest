@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+CRC: 2405926514
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f9c8690bf2f5b4a9a763181351d12784
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b0363f7088f9761414f730641bf9a24b
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Hessburg - Triangle Set Square/Textures/Triangle_Normal.psd
+- Packages/com.unity.textmeshpro/Editor Resources/Gizmos/TMP - Font Asset Icon.psd
+- Packages/com.unity.textmeshpro/Editor Resources/Gizmos/TMP - Text Component Icon.psd
+- Assets/Hessburg - Triangle Set Square/Textures/Triangle_Metalllic(R)_Smoothness(A).psd
+- Assets/Hessburg - Triangle Set Square/Textures/Triangle_MainTexture.psd
+Dependencies: []

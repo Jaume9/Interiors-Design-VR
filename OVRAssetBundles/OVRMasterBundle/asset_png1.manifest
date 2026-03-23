@@ -1,0 +1,46 @@
+ManifestFileVersion: 0
+CRC: 2594974411
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: c407d01203bf8a82862af61f7abe3397
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b0363f7088f9761414f730641bf9a24b
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_7_Normal.png
+- Assets/Assets/Models/Furniture/Source/Textures/chair_chair_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_2_Height.png
+- Assets/Oculus/SampleFramework/Usage/SharedAssets/Textures/room_atlas_02_msm.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_11_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_5_Albedo.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_7_Height.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_5_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_5_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_1_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_1_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_14_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_6_Height.png
+- Assets/Oculus/SampleFramework/Usage/SharedAssets/Textures/room_atlas_02.png
+- Assets/Oculus/SampleFramework/Usage/Locomotion/Textures/floor_tile_01_amb.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_10_Metallic.png
+- Assets/AK Studio Art/Waste Can/Textures/Waste_Can_MetallicSmoothness.png
+- Assets/Oculus/SampleFramework/Usage/SharedAssets/Textures/room_atlas_02_nml.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_14_Metallic.png
+- Assets/Oculus/VR/Textures/MetaQuestTouchPro/controller_r_lo_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_12_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_4_Height.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_8_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_10_Albedo.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_4_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_3_Occlusion.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_13_Normal.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_13_Metallic.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_2_Albedo.png
+- Assets/CaptainCatSparrow/PBR_Materials/500_Materials/Textures/Walls/Wall_8_Height.png
+Dependencies: []
